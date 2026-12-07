@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "version": "0.1.0",
+  "dimension": "coloring",
+  "styles": [
+    {
+      "id": "sin-color",
+      "name": "No color",
+      "mode": "boceto",
+      "guidance": "Leave the background and all interiors white. Apply no fills, textures, shadows, or gradients."
+    },
+    {
+      "id": "color-plano",
+      "name": "Flat color",
+      "mode": "ilustracion-color",
+      "guidance": "Use one uniform opaque fill per intended region. Do not introduce gradients, shadows, or texture."
+    },
+    {
+      "id": "cel-shading",
+      "name": "Cel shading",
+      "mode": "ilustracion-color",
+      "guidance": "Use a base tone, shadow, and highlight in the main color families where they aid readability, with hard tonal edges and a coherent light direction. Do not outline purely tonal transitions with structural ink; use no gradients or textures."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "distribution": {
+    "name": "TrazoStudio Image Master Pack",
+    "version": "0.1.2",
+    "tagline": "Professional artistic knowledge for AI-powered image generation.",
+    "canonical_language": "en",
+    "based_on": "0.1.1",
+    "skills": {
+      "trazostudio-image-master": "0.1.2",
+      "trazostudio-image-review": "0.1.2"
+    },
+    "renamed_from": {
+      "trazostudio-imagen-maestra": "trazostudio-image-master",
+      "trazostudio-revisar-imagen": "trazostudio-image-review"
+    }
+  },
+  "source": {
+    "repository": "https://github.com/harlensvaldes/trazoStudio",
+    "commit": "82300e3d520d310218c7684f47d2965b7860ffb7",
+    "retrieved_utc_date": "2026-12-07",
+    "original_skill_versions": {
+      "estilos-ilustracion": "0.2.0",
+      "estilos-coloreado": "0.2.0",
+      "composicion-prompt-imagen": "0.2.0",
+      "formatos-boceto": "0.4.0",
+      "validacion-boceto": "0.2.0"
+    },
+    "original_catalog_versions": {
+      "estilos-ilustracion/catalogo.json": "0.1.0-doodle-v2.1-rc.1",
+      "estilos-coloreado/catalogo.json": "0.1.0"
+    },
+    "canvas_adapter_version": "0.3.0",
+    "contracts_incorporated": [
+      {
+        "path": "docs/closures/ADVANCED-DOODLE-STROKE-HIERARCHY-001/DECISION.md",
+        "designation": "Owner decision, 2026-12-06",
+        "incorporated_aspects": "Advanced Doodle: artistic priority, 100 / about 85-90 / preferably at least 75 percent as design references, local exceptions, official mask for extraction claims"
+      },
+      {
+        "path": "docs/politica-modalidades-tinta.md",
+        "designation": "Owner decision, 2026-12-06",
+        "incorporated_aspects": "black ink default, magenta alternative, effective detector-band separation"
+      },
+      {
+        "path": "docs/dibujante-bocetos/doodle-v2.1.md",
+        "designation": "Doodle V2.1 artistic direction",
+        "incorporated_aspects": "personality, acting, expressive simplicity, basic versus advanced"
+      },
+      {
+        "path": "docs/dibujante-bocetos/modes.md",
+        "version": "1.2.0-rc.3",
+        "incorporated_aspects": "sketch without fills; flat-color and cel-shading treatments"
+      },
+      {
+        "path": "docs/dibujante-bocetos/quality-policies.md",
+        "version": "1.2.0-rc.3",
+        "incorporated_aspects": "master image quality and black or magenta color separation"
+      },
+      {
+        "path": ".agents/skills/validacion-boceto/references/stroke-visibility-policy.md",
+        "designation": "visibility and extractability policy",
+        "incorporated_aspects": "visible, opaque, robust structural lines; no extraction claims without the official mask"
+      }
+    ]
+  },
+  "scope": "Portable raster master image generation and review only; no TrazoStudio repository, server, or extraction, compaction, organization, or animation engine."
+}

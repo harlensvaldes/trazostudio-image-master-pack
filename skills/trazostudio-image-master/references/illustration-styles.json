@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "source": "Adapted from the illustration style catalog in the pinned source commit; see PROVENANCE.json",
+  "styles": [
+    {
+      "id": "toon",
+      "guidance": "Clean, expressive animation-inspired shapes, a readable silhouette, and controlled exaggeration.",
+      "basic": "Large shapes and a few strong expression accents.",
+      "advanced": "Selective anatomy, overlaps, and details without crowding the silhouette."
+    },
+    {
+      "id": "doodle",
+      "guidance": "Personality and intention before geometry; expressive simplicity and readable acting.",
+      "basic": "A compact silhouette and essential lines while preserving personality.",
+      "advanced": "Subordinate expressive details and line hierarchy without losing spontaneity."
+    },
+    {
+      "id": "anime",
+      "guidance": "Intentional angular accents, stylized proportions, and expression cues suited to the subject.",
+      "basic": "Readable face, hair, and clothing built from broad shapes and few internal lines.",
+      "advanced": "Selected feature, seam, and silhouette details without imposing a shading treatment."
+    },
+    {
+      "id": "semi-realista",
+      "guidance": "Believable proportions and articulation with texture simplified into designed shapes.",
+      "basic": "Broad masses and essential anatomical landmarks.",
+      "advanced": "Selective anatomical detail and overlaps without photographic texture."
+    }
+  ]
+}
